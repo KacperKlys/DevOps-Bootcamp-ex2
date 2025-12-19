@@ -1,2 +1,3 @@
 # DevOps-Bootcamp-ex2
-Exercies chapter 2 from DevOps Bootcamp
+
+This repo contains exercices related to chapter 2 - shell scripting
